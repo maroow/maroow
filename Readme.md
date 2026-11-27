@@ -1,99 +1,37 @@
-<h1> </h1>
-<h1 align="center"> Hi there, I'm Marc :wave:
-</h1> 
+# Hi there, I'm Marc 👋 · Servus, ich bin Marc 👋
 
-<img align="left" src="https://github-readme-stats-git-master-maroow.vercel.app/api?username=maroow&show_icons=true&theme=dark&count_private=true"/>
-<img src="https://github-readme-stats-git-master-maroow.vercel.app/api/top-langs?username=maroow&show_icons=true&layout=compact&theme=dark&hide=makefile,batchfile,HTML&langs_count=10"/>
-<h1> </h1>
+**EN:** Electrical engineer, graduated from HTWG Konstanz. Now working in the communication and measurement industry. In my free time I build projects where electronics and software meet.
 
+**DE:** Elektroingenieur (Abschluss an der HTWG Konstanz). Heute arbeite ich in der Nachrichten- und Messtechnikbranche. In meiner Freizeit baue ich Projekte, bei denen Elektronik und Software zusammenkommen.
 
-- electrical engineering student at <a href="https://www.htwg-konstanz.de/hochschule/fakultaeten/elektro-und-informationstechnik/uebersicht/"> UAS Constance </a> <br>
-- member of <a href="http://elaketric.de"> eLaketric Racing Team </a>  &emsp; <a href="https://www.instagram.com/elaketric/"> <img src="icons/Instagram-Icon.png" alt="Instagram" width="40" height="40"/> </a>
-- high interest in **Sensorsystems | Test & Measurement Automation** <br>
-- currently learning **CoAP | MQTT | REST API | RTOS | SQL**
- 
-<h1> </h1>
+---
 
+## 💼 What I do · Was ich mache
 
-<h3 align="left">Languages:</h3>
-<p align="left"> 
-    <a href="https://de.wikipedia.org/wiki/C_(Programmiersprache)" target="_blank" rel="noreferrer"> 
-        <img src="icons/c-original.svg" alt="c" width="40" height="40"/> 
-    </a> 
-    <a href="https://de.wikipedia.org/wiki/C%2B%2B" target="_blank" rel="noreferrer"> 
-        <img src="icons/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/> 
-    </a> 
-    <a href="https://docs.microsoft.com/de-de/dotnet/csharp/tour-of-csharp/" target="_blank" rel="noreferrer"> 
-        <img src="icons/csharp-original.svg" alt="csharp" width="40" height="40"/> 
-    </a> 
-    <a href="https://www.python.org" target="_blank" rel="noreferrer"> 
-        <img src="icons/python-original.svg" alt="python" width="40" height="40"/> 
-    </a> 
-    <a href="https://www.mathworks.com/" target="_blank" rel="noreferrer"> 
-        <img src="icons/matlab-original.svg" alt="matlab" width="40" height="40"/> 
-    </a>
-    <a href="https://www.java.com" target="_blank" rel="noreferrer"> 
-        <img src="icons/java-original.svg" alt="java" width="40" height="40"/> 
-    </a> 
-    <a href="https://www.latex-project.org" target="_blank" rel="noreferrer">
-        <img src="icons/latex-original.svg" alt="LaTeX" width="" height="40"/>
-    </a>
-</p>
-<h1> </h1>
+- **EN:** Working with different communication systems (wired & wireless)
+- **DE:** Arbeit mit verschiedenen Kommunikationssystemen (kabelgebunden & funkbasiert)
+- **EN:** Tinkering with SDRs (Software Defined Radios)
+- **DE:** Basteln mit SDRs (Software Defined Radios)
+- **EN:** Tinkering with different embedded systems & microcontrollers (AVR, STM32, Raspberry Pi)
+- **DE:** Basteln mit verschiedenen Embedded-Systemen & Mikrocontrollern (AVR, STM32, Raspberry Pi)
+- **EN:** Automating measurement equipment
+- **DE:** Automatisierung von Messgeräten
+- **EN:** 3D printing enthusiast (Bambu Lab P1S)
+- **DE:** 3D-Druck-Enthusiast (Bambu Lab P1S)
 
-<h3 align="left">Plattforms:</h3>
-<p align="left">
-    <a href="https://www.microsoft.com/de-de/windows" target="_blank" rel="noreferrer">
-        <img src="icons/microsoft-original.svg" alt="Windows" width="40" height="40"/>
-    </a>
-    <a href="https://www.linux.org" target="_blank" rel="noreferrer">
-        <img src="icons/linux-original.svg" alt="Linux" width="40" height="40"/>
-    </a>
-    <a href="https://www.android.com/intl/de_de/" target="_blank" rel="noreferrer">
-        <img src="icons/android-original.svg" alt="Android" width="40" height="40"/>
-    </a>
-    <a href="https://www.raspberrypi.org" target="_blank" rel="noreferrer">
-        <img src="icons/raspberrypi-original.svg" alt="Raspberry Pi" width="40" height="40"/>
-    </a>
-    <a href="https://www.arduino.cc" target="_blank" rel="noreferrer">
-        <img src="icons/arduino-original.svg" alt="Arduino" width="40" height="40"/>
-    </a>
-    <a href="https://www.microchip.com/en-us/products/microcontrollers-and-microprocessors/8-bit-mcus/avr-mcus" target="_blank" rel="noreferrer">
-        <img src="icons/AVR_blau.svg" alt="AVR" width="40" height="40"/>
-    </a>
-    <a href="https://www.st.com/en/microcontrollers-microprocessors/stm32-32-bit-arm-cortex-mcus.html" target="_blank" rel="noreferrer">
-        <img src="icons/STMicroelectronics_logo.svg" alt="STM32" width="40" height="40"/>
-    </a>
-</p>
-<h1> </h1>
+## 🛠️ Languages & Tools · Sprachen & Werkzeuge
 
-<h3 align="left">Tools & Technologies:</h3> 
-<p align="left">
-    <a href="https://code.visualstudio.com" target="_blank" rel="noreferrer">
-        <img src="icons/vscode-original.svg" alt="Visual Studio Code" width="40" height="40"/>
-    </a>
-    <a href="https://git-fork.com" target="_blank" rel="noreferrer">
-        <img src="icons/Fork_logo.png" alt="Fork" width="40" height="40"/>
-    </a>
-    <a href="https://www.autodesk.de/products/fusion-360/personal" target="_blank" rel="noreferrer">
-        <img src="icons/fusion360-original.svg" alt="Fusio360" width="40" height="40"/>
-    </a>
-    <a href="https://www.altium.com/de/altium-designer" target="_blank" rel="noreferrer">
-        <img src="icons/altium-designer.png" alt="Altium Designer" width="40" height="40"/>
-    </a>
-    <a href="https://de.mathworks.com/products/simulink.html" target="_blank" rel="noreferrer">
-        <img src="icons/Simulink_Logo.png" alt="Simulink" width="40" height="40"/>
-    </a>
-    <a href="https://www.ni.com/de-de/shop/labview.html" target="_blank" rel="noreferrer">
-        <img src="icons/labview-original.svg" alt="Labview" width="40" height="40"/>
-    </a>
-    <a href="https://dotnet.microsoft.com/" target="_blank" rel="noreferrer"> 
-        <img src="icons/NET_Logo.svg" alt="dotnet" width="40" height="40"/> 
-    </a>
-    <a href="https://www.mongodb.com/de-de" target="_blank" rel="noreferrer">
-        <img src="icons/mongodb-original.svg" alt="MongoDB" width="40" height="40">
-    </a>
-    <a href="https://mongoose.ws" target="_blank" rel="noreferrer">
-        <img src="icons/mongoose_logo.svg" alt="Mongoose" width="40" height="40">
-    </a>
-</p>
+**Languages:** C · C++ · C# · Python
+
+**Platforms:** Windows · Linux · Android · Raspberry Pi · Arduino · AVR · STM32
+
+**Tools:** VS Code · FreeCAD · Altium Circuit Maker · GNU Radio
+
+## 📌 Projects · Projekte
+
+- **[grab-o-scope](https://github.com/maroow/grab-o-scope):** Captures an oscilloscope screen as a .png file. *(Python, fork)*
+- **[Arduino-LiquidCrystal-I2C-library](https://github.com/maroow/Arduino-LiquidCrystal-I2C-library):** LCD library for Arduino over I2C. *(C++, fork)*
+
+---
+
+*Thanks for stopping by! · Danke fürs Vorbeischauen!* ✌️
