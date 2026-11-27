@@ -8,8 +8,6 @@
 
 ## 💼 What I do · Was ich mache
 
-## 💼 What I do · Was ich mache
-
 - 🇬🇧 Working with different communication systems (wired & wireless)
 - 🇩🇪 Arbeit mit verschiedenen Kommunikationssystemen (kabelgebunden & funkbasiert)
 
