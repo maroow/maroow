@@ -1,31 +1,37 @@
 # Hi there, I'm Marc 👋 · Servus, ich bin Marc 👋
 
-**EN:** Electrical engineer, graduated from HTWG Konstanz. Now working in the communication and measurement industry. In my free time I build projects where electronics and software meet.
+ 🇬🇧 Electrical engineer, graduated from HTWG Konstanz. Now working in the communication and measurement industry. In my free time I build projects where electronics and software meet.
 
-**DE:** Elektroingenieur (Abschluss an der HTWG Konstanz). Heute arbeite ich in der Nachrichten- und Messtechnikbranche. In meiner Freizeit baue ich Projekte, bei denen Elektronik und Software zusammenkommen.
+ 🇩🇪 Elektroingenieur (Abschluss an der HTWG Konstanz). Heute arbeite ich in der Nachrichten- und Messtechnikbranche. In meiner Freizeit baue ich Projekte, bei denen Elektronik und Software zusammenkommen.
 
 ---
 
 ## 💼 What I do · Was ich mache
 
-- **EN:** Working with different communication systems (wired & wireless)
-- **DE:** Arbeit mit verschiedenen Kommunikationssystemen (kabelgebunden & funkbasiert)
+## 💼 What I do · Was ich mache
+
+- 🇬🇧 Working with different communication systems (wired & wireless)
+- 🇩🇪 Arbeit mit verschiedenen Kommunikationssystemen (kabelgebunden & funkbasiert)
+
 <br>
 
-- **EN:** Tinkering with SDRs (Software Defined Radios)
-- **DE:** Basteln mit SDRs (Software Defined Radios)
+- 🇬🇧 Tinkering with SDRs (Software Defined Radios)
+- 🇩🇪 Basteln mit SDRs (Software Defined Radios)
+
 <br>
 
-- **EN:** Tinkering with different embedded systems & microcontrollers (AVR, STM32, Raspberry Pi)
-- **DE:** Basteln mit verschiedenen Embedded-Systemen & Mikrocontrollern (AVR, STM32, Raspberry Pi)
+- 🇬🇧 Tinkering with different embedded systems & microcontrollers (AVR, STM32, Raspberry Pi)
+- 🇩🇪 Basteln mit verschiedenen Embedded-Systemen & Mikrocontrollern (AVR, STM32, Raspberry Pi)
+
 <br>
 
-- **EN:** Automating measurement equipment
-- **DE:** Automatisierung von Messgeräten
+- 🇬🇧 Automating measurement equipment
+- 🇩🇪 Automatisierung von Messgeräten
+
 <br>
 
-- **EN:** 3D printing enthusiast (Bambu Lab P1S)
-- **DE:** 3D-Druck-Enthusiast (Bambu Lab P1S)
+- 🇬🇧 3D printing enthusiast (Bambu Lab P1S)
+- 🇩🇪 3D-Druck-Enthusiast (Bambu Lab P1S)
 
 ## 🛠️ Languages & Tools · Sprachen & Werkzeuge
 
